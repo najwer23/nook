@@ -139,7 +139,7 @@ export const Payments: React.FC<{
                 label={'Year'}
                 validatorOptions={[{ type: 'empty' }]}
                 name="year"
-                options={Array.from({ length: Math.max(0, Number(currentYear) - START_YEAR + 1) }, (_, i) => {
+                options={Array.from({ length: Math.max(0, Number(currentYear) - START_YEAR + 2) }, (_, i) => {
                   const y = START_YEAR + i;
                   return {
                     value: y.toString(),
