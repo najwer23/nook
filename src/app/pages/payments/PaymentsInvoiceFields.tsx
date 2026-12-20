@@ -45,8 +45,8 @@ export const PaymentsInvoiceFields: React.FC<{
               key={col.cellName}
               label={col.cellText}
               name={col.cellName}
-              type={col.cellType}
-              step={col.cellType === 'number' ? 0.01 : undefined}
+              type={col.cellType === 'currency' ? 'number' : col.cellType}
+              step={col.cellType === 'currency' ? 0.01 : undefined}
               placeholder={col.cellText}
               disabled={col.disabledAdd}
               validatorOptions={col.validatorOptions}
