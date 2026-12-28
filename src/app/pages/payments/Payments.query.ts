@@ -1,7 +1,7 @@
 import { apiOrigin } from '@app/api/apiOrigin';
-import type { FetchClientBasePayload, FetchClientBaseResponse } from '@app/fetchClient/fetchClient.types';
-import { fetchClientConfig } from '@app/fetchClient/fetchClientConfig';
-import { fetchClientExecute } from '@app/fetchClient/fetchClientExecute';
+import type { FetchClientBasePayload, FetchClientBaseResponse } from '@app/fetchclient/FetchClient.types';
+import { fetchClientConfig } from '@app/fetchclient/fetchClientConfig';
+import { fetchClientExecute } from '@app/fetchclient/fetchClientExecute';
 import type { TableColumn, TableRow } from 'najwer23morsels/lib/Table';
 
 export interface QueryPaymentsTableResponse extends FetchClientBaseResponse {

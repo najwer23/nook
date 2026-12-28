@@ -1,4 +1,4 @@
-import { fetchClientExecuteExternal } from '@app/fetchClient/fetchClientExecuteExternal';
+import { fetchClientExecuteExternal } from '@app/fetchclient/fetchClientExecuteExternal';
 import type { StockQuotesResponse } from './StockQuotes.types';
 
 export const queryStockQuotes = (currency: string): Promise<StockQuotesResponse> => {
