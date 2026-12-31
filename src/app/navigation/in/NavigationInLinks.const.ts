@@ -19,6 +19,7 @@ const sections: NavigationLinkSection[] = [
       { to: '/in/weight', label: 'Weight' },
       { to: '/in/vacations', label: 'Vacations' },
       { to: '/in/music', label: 'Music' },
+      { to: '/gps-session', label: 'Gps Session' },
     ],
   },
   {
