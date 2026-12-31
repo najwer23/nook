@@ -7,6 +7,7 @@ import { Layout } from '@app/layout/Layout';
 import { BlogPostCreator } from '@app/pages/blogpostcreator/BlogPostCreator';
 import { ErrorNotFound } from '@app/pages/error/ErrorNotFound';
 import { Ex } from '@app/pages/ex/Ex';
+import { GpsSession } from '@app/pages/gpssession/GpsSession';
 import { Music } from '@app/pages/music/Music';
 import { Payments } from '@app/pages/payments/Payments';
 import { StockQuotes } from '@app/pages/stockquotes/StockQuotes';
@@ -56,6 +57,10 @@ export const router = createHashRouter([
       {
         path: '/music',
         element: <Music />,
+      },
+      {
+        path: '/gps-session',
+        element: <GpsSession />,
       },
       {
         path: '*',

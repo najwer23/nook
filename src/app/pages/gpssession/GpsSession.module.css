@@ -1,0 +1,13 @@
+@layer n23GpsSession {
+  .mapContainerWrapper {
+    border-radius: 12px;
+    corner-shape: squircle;
+    padding: 0px;
+  }
+
+  .mapContainerWrapper :global(.leaflet-container) {
+    border: 2px solid black;
+    border-radius: 12px;
+    corner-shape: squircle;
+  }
+}
