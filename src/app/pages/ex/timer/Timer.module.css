@@ -1,44 +1,46 @@
-.timer {
-  padding: 10px;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 200px;
-  font-size: 140px;
-  background: darkgrey;
-  color: black;
-  font-weight: bold;
-  border-radius: 5px;
-}
-
-.timerControls {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  padding: 20px 0 20px 0;
-
-  & > * {
-    height: 60px;
-    width: 30%;
+@layer Timer {
+  .timer {
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    font-size: 140px;
+    background: darkgrey;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
   }
-}
 
-.timerIcon {
-  border: 0;
-  background: transparent;
-  box-sizing: border-box;
-  width: 0;
+  .timerControls {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 0 20px 0;
 
-  border-color: transparent transparent transparent white;
+    & > * {
+      height: 60px !important;
+      width: 30% !important;
+    }
+  }
 
-  border-style: solid;
-  border-width: 17px 0 17px 30px;
-  margin: auto;
+  .timerIcon {
+    border: 0;
+    background: transparent;
+    box-sizing: border-box;
+    width: 0;
 
-  &.paused {
-    height: 30px;
-    border-style: double;
-    border-width: 0px 0 0px 30px;
+    border-color: transparent transparent transparent white;
+
+    border-style: solid;
+    border-width: 17px 0 17px 30px;
+    margin: auto;
+
+    &.paused {
+      height: 30px;
+      border-style: double;
+      border-width: 0px 0 0px 30px;
+    }
   }
 }

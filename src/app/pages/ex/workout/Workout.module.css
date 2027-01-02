@@ -1,10 +1,12 @@
-.repRow {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
+@layer Workout {
+  .repRow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
 
-.repsDone > * {
-  height: 100px;
-  width: 100%;
+  .repsDone > * {
+    height: 100px !important;
+    width: 100% !important;
+  }
 }
