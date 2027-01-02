@@ -174,7 +174,11 @@ export const GpsSession: React.FC = () => {
         );
       })}
 
-      {isFetchingNextPageQueryGpsSession && <LoaderDots />}
+      {isFetchingNextPageQueryGpsSession && (
+        <Grid layout="container" minHeight={'50px'}>
+          <LoaderDots />
+        </Grid>
+      )}
 
       {hasNextPageQueryGpsSession && !isFetchingNextPageQueryGpsSession && (
         <>
