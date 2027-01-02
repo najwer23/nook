@@ -9,7 +9,7 @@ import { Typography } from 'najwer23morsels/lib/Typography';
 import { useMemo, useState } from 'react';
 import { chartDataVisitors } from './chartData/chartDataVisitors';
 import { queryVisitorsHits } from './Visitors.query';
-import { sortByDate, sumByDate, sumByYear } from './Visitors.utils';
+import { fillMissingDates, sortByDate, sumByDate, sumByYear } from './Visitors.utils';
 
 const START_YEAR = 2026;
 
@@ -42,18 +42,18 @@ export const Visitors = () => {
   }, [analytics]);
 
   const pageViewsByDate = useMemo(() => {
-    return sortByDate(sumByDate(analytics));
-  }, [analytics]);
+    return fillMissingDates(sortByDate(sumByDate(analytics)), year);
+  }, [analytics, year]);
 
   const resumeViews = useMemo(() => {
     const resumeItems = analytics.filter((item) => item.path === '/resume');
-    return sortByDate(sumByDate(resumeItems));
-  }, [analytics]);
+    return fillMissingDates(sortByDate(sumByDate(resumeItems)), year);
+  }, [analytics, year]);
 
   const blogViews = useMemo(() => {
     const blogItems = analytics.filter((item) => item.path.startsWith('/blog'));
-    return sortByDate(sumByDate(blogItems));
-  }, [analytics]);
+    return fillMissingDates(sortByDate(sumByDate(blogItems)), year);
+  }, [analytics, year]);
 
   const maxViewDay = useMemo(() => {
     return pageViewsByDate.reduce(
